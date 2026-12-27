@@ -1,0 +1,6 @@
+{
+  "name": "TermShell",
+  "description": "Authentic Linux terminal emulator with persistent shell sessions, ANSI color schemes, tab completion, multi-tab management, and built-in nano text editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

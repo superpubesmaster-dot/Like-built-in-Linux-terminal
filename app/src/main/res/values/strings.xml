@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">TermShell</string>
+    <string name="cd_new_tab">New terminal tab</string>
+    <string name="cd_close_tab">Close tab</string>
+    <string name="cd_search">Search terminal output</string>
+    <string name="cd_files">Toggle file explorer</string>
+    <string name="cd_more_options">More options</string>
+    <string name="cd_interrupt">Send interrupt signal (Ctrl+C)</string>
+    <string name="cd_close_search">Close search</string>
+    <string name="cd_prev_match">Previous match</string>
+    <string name="cd_next_match">Next match</string>
+    <string name="cd_refresh">Refresh directory</string>
+    <string name="cd_parent_dir">Go to parent directory</string>
+    <string name="cd_new_file">Create new file</string>
+    <string name="cd_new_folder">Create new folder</string>
+    <string name="cd_delete_file">Delete item</string>
+    <string name="cd_terminal_settings">Terminal preferences</string>
+    <string name="menu_paste">Paste</string>
+    <string name="menu_copy_all">Copy scrollback</string>
+    <string name="menu_export">Export transcript</string>
+    <string name="menu_clear">Clear screen (Ctrl+L)</string>
+    <string name="menu_reset">Reset terminal</string>
+    <string name="menu_send_eof">Send EOF (Ctrl+D)</string>
+    <string name="menu_preferences">Preferences</string>
+    <string name="menu_new_tab">New tab</string>
+    <string name="search_placeholder">Find in terminal...</string>
+    <string name="reverse_search_label">(reverse-i-search)</string>
+    <string name="preferences_title">Preferences</string>
+    <string name="files_title">Files</string>
+    <string name="empty_dir">Directory is empty</string>
+</resources>
